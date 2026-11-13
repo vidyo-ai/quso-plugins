@@ -1,0 +1,54 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "quso",
+  "version": "0.1.0",
+  "description": "Turn long videos into short clips, then post or schedule them to your social accounts from the chat, with the quso.ai connector and a skill that knows the workflow.",
+  "author": {
+    "name": "quso.ai",
+    "email": "help@quso.ai",
+    "url": "https://quso.ai"
+  },
+  "homepage": "https://quso.ai",
+  "repository": "https://github.com/vidyo-ai/quso-plugins",
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "clips",
+    "social media",
+    "scheduling",
+    "captions"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "quso.ai",
+        "shortDescription": "Clip, post and schedule videos",
+        "longDescription": "quso.ai turns long videos into short vertical clips and posts them to your social accounts. This plugin lets ChatGPT work with your existing quso.ai account.\n\nWhat you can do:\n- Import a video from a public link and get clips with titles, scores, summaries and transcripts.\n- Find clips about a topic across your projects, and watch them in a panel in the chat, with their crop and captions.\n- Render a clip as a vertical 9:16 video with animated captions, and get a download link.\n- Post or schedule clips, finished renders, your own videos or images, and text posts to YouTube, TikTok, Instagram, Facebook, LinkedIn, X, Bluesky, Threads, Telegram, Reddit and Snapchat.\n- See, cancel or move your scheduled posts.\n\nWho it is for: video creators, podcasters and social media teams who already use quso.ai.\n\nHow it works:\n- You sign in on quso.ai and choose Allow. The connection works in one quso.ai workspace.\n- Importing a video uses processing minutes from your quso.ai account.\n- Posts are public. Posting tools are marked destructive and open-world, so ChatGPT can ask you to approve each post, depending on your app permissions. The plugin also asks ChatGPT to confirm each import and post with you. In the panel, a post needs your tap.\n\nLimitations:\n- Works only with an existing quso.ai account that can connect AI apps. You cannot create an account in ChatGPT.\n- Renders are vertical 9:16 only, in quso.ai's standard look. For other formats or templates, use the quso.ai editor.\n- Pinterest is not available.\n- Each connection has hourly usage limits. The documentation lists them.\n\nYour data: quso.ai receives only what ChatGPT puts in each tool request. It does not read your chat history. Transcripts and clip text come from the video's audio and are treated as content, not instructions.",
+        "developerName": "Vidyoai Internet Ventures, Inc",
+        "category": "Creativity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://quso.ai",
+        "supportURL": "https://helpdesk.quso.ai",
+        "privacyPolicyURL": "https://quso.ai/privacy-policy",
+        "termsOfServiceURL": "https://quso.ai/terms-of-service",
+        "defaultPrompt": [
+          "Show me the best clips about hiring from my latest quso.ai project.",
+          "Which posts do I have scheduled this week on quso.ai?",
+          "Render the top clip from my newest quso.ai project and give me the download link."
+        ],
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/icon.png"
+      },
+      "review": {
+        "commerce": false,
+        "commerce_description": "This plugin does not sell products or process payments."
+      },
+      "publication": {
+        "release_notes": "First release. Import videos, find and preview clips, render clips, and post or schedule them to connected social accounts."
+      }
+    }
+  }
+}

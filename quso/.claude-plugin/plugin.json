@@ -1,0 +1,15 @@
+{
+  "name": "quso",
+  "displayName": "quso.ai",
+  "version": "0.1.0",
+  "description": "Turn long videos into short clips, then post or schedule them to your social accounts from the chat, with the quso.ai connector and a skill that knows the workflow.",
+  "author": {
+    "name": "quso.ai",
+    "url": "https://quso.ai"
+  },
+  "homepage": "https://quso.ai",
+  "privacyPolicyUrl": "https://quso.ai/privacy-policy",
+  "repository": "https://github.com/vidyo-ai/quso-plugins",
+  "license": "MIT",
+  "keywords": ["video", "clips", "social media", "scheduling", "captions"]
+}
