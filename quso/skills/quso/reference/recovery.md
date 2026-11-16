@@ -33,5 +33,5 @@ A refused call returns `<code>: <message>`. The message is written for the perso
 
 ## A connection that does not work
 
-- The sign-in page says connecting is invite-only: the person's account cannot connect yet. Connecting needs a paid quso.ai plan, and paid accounts are being added in stages.
+- The sign-in page says connecting is invite-only: the person's account cannot connect yet.
 - The tools are missing in a conversation: the connector may be off for this conversation, or not added. In ChatGPT, the person picks quso with `@quso` in each message that needs it.
