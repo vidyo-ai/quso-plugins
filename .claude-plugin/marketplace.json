@@ -1,0 +1,15 @@
+{
+  "name": "quso",
+  "description": "quso.ai plugins: turn long videos into clips and social posts from a conversation.",
+  "owner": {
+    "name": "quso.ai",
+    "url": "https://quso.ai"
+  },
+  "plugins": [
+    {
+      "name": "quso",
+      "source": "./quso",
+      "description": "Turn long videos into short clips, then post or schedule them to your social accounts from the chat, with the quso.ai connector and a skill that knows the workflow."
+    }
+  ]
+}
