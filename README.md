@@ -10,6 +10,16 @@ quso.ai plugins for AI apps. The `quso/` folder is one plugin that both director
 
 The plugin pairs the quso.ai MCP connector (`https://mcp.quso.ai/mcp`) with the quso skill.
 
+## Install the skill alone
+
+Other coding agents (Cursor, Codex, Claude Code and more) can install only the skill with the [skills CLI](https://skills.sh):
+
+```bash
+npx skills add vidyo-ai/quso-plugins
+```
+
+The skill needs the quso.ai connector: add `https://mcp.quso.ai/mcp` to the agent and sign in, as https://quso.ai/mcp shows. `skills.sh.json` points the CLI at `quso/skills/`.
+
 ## Where the skill comes from
 
 The skill's source is the quso.ai MCP server's repository (`app/mcp/distribution/skill/quso/`), and the server serves it at `/mcp/skill/quso.zip`. Do not edit `quso/skills/quso/` here: copy it from the server after a release.
