@@ -4,7 +4,7 @@ A refused call returns `<code>: <message>`. The message is written for the perso
 
 | Code | What it means | What to do |
 | --- | --- | --- |
-| `invalid_argument` | An argument is wrong or out of range: a time too soon, a caption too long, a missing Reddit title. | Fix the argument the message names, show the person anything that changed, then call again. |
+| `invalid_argument` | An argument is wrong or out of range: a time too soon, a caption too long, a missing Reddit title. | Fix the argument the message names. If the call spends minutes or posts, show the person what changed and wait for a clear yes before you call again; otherwise call again. |
 | `not_found` | The id does not exist in this workspace. | Check the workspace with `whoami`. Find the right id with `list_projects`, `search_clips`, `list_renders` or `list_posts`. |
 | `unsupported_platform` | `import_media` cannot import from that site. | Ask for a link from a supported site, or for the file itself (`pick_file`, or `create_upload` in an app with a shell). |
 | `media_unavailable` | The video is private, removed, live, or cannot be read. For a file attached to the chat, the chat app would not hand it over: its link may have expired. | Ask for a public link or the file. For an attached file, ask the person to attach it again, then call again. |
@@ -28,8 +28,8 @@ A refused call returns `<code>: <message>`. The message is written for the perso
 `get_post` says at which stage a post failed and why:
 
 - `render`: the clip could not be rendered. Try `render_clip` to see the reason, or choose another clip.
-- `validation`: the platform's rules refused it, for example a caption or video too long for that platform. Fix it and post again; this makes a new post.
-- `post`: the platform refused or did not answer. Check the account is still connected (`list_social_accounts`); if it is, post again later.
+- `validation`: the platform's rules refused it, for example a caption or video too long for that platform. Fix it, show the person what changed and wait for a clear yes, then post again; this makes a new post.
+- `post`: the platform refused or did not answer. Check the account is still connected (`list_social_accounts`); if it is, ask the person whether to post again, and post again only on a clear yes.
 
 ## A connection that does not work
 
