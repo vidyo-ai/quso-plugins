@@ -31,8 +31,9 @@ LEFT_OUT = ("curl_example", "upload_url", "complete_upload", "publish_media", "P
 REPLACEMENTS = {
     "SKILL.md": [
         (
-            "or post or schedule clips, videos, images or text to TikTok,",
-            "or post or schedule clips, finished renders or text to TikTok,",
+            "or to check, move or cancel scheduled posts.\n",
+            "to check, move or cancel scheduled posts, or to connect a social"
+            " account or upload a file.\n",
         ),
         (
             "Where this skill and a tool's description disagree, follow the"

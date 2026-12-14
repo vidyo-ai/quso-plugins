@@ -1,6 +1,6 @@
 ---
 name: quso
-description: Turns long videos into short clips and social posts with the quso.ai MCP tools. Use when the person asks to import a video or a backlog of videos, find, watch or choose clips, write captions or post copy, render a clip, or post or schedule clips, finished renders or text to TikTok, YouTube, Instagram, Facebook, LinkedIn, X, Bluesky, Threads, Telegram, Reddit or Snapchat through quso.ai, or to check, move or cancel scheduled posts.
+description: Turns long videos into short clips and social posts with the quso.ai MCP tools. Use when the person asks to import a video or a backlog of videos, find, watch or choose clips, write captions or post copy, render a clip, or post or schedule clips, videos, images or text to TikTok, YouTube, Instagram, Facebook, LinkedIn, X, Bluesky, Threads, Telegram, Reddit or Snapchat through quso.ai, to check, move or cancel scheduled posts, or to connect a social account or upload a file.
 metadata:
   version: "6f8bcc8a39cd"
 ---
