@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Copy the quso skill that an MCP host serves into quso/skills/quso.
+# Copy the quso skill that an MCP host serves into quso/skills/quso, then build
+# skills/quso, the copy skills.sh installs, from it (scripts/build-skills-sh.py).
 # Usage: scripts/sync-skill.sh https://mcp.quso.ai
 # The host serves the skill's files as one zip at /mcp/skill/quso.zip, with
 # its version stamped in. Nothing in the zip is run: it is unpacked into a
@@ -27,4 +28,5 @@ fi
 rm -rf "$root/quso/skills/quso"
 cp -R "$work/x/quso" "$root/quso/skills/quso"
 grep -o 'This skill is version [0-9a-f]*' "$root/quso/skills/quso/SKILL.md"
+python3 "$root/scripts/build-skills-sh.py" || exit 1
 echo "Copied. Raise version in quso/plugin.json and quso/.claude-plugin/plugin.json."
