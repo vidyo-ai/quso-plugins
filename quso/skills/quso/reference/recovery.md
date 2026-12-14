@@ -18,6 +18,14 @@ A refused call returns `<code>: <message>`. The message is written for the perso
 | `already_posted` | On a plan with scheduling, the clip already went out, is booked, or is going out on a target platform of this social set; or a post of it there may have gone out (its outcome is unknown). Nothing was posted. The message names each post, with its time and link. A Story counts only against a Story, and only for its day. | Tell the person where it already went out. Post only to the platforms where it has not, by leaving the others out of `targets`, or choose another clip. Pass `repost: true` only when the person asks to post it there again, for example because the platform took the post down. |
 | `template_not_supported` | The look of the workspace's default 9:16 template cannot be used for this clip: for example, no clip was exported with it in quso.ai yet, it changed since its last export, or this clip's layout cannot match it. `publish_clip` does not post quso.ai's stock look in its place. Nothing was posted. | Pass on why, then offer the ways on that the message gives. When it says so: the person exports one clip with that template in quso.ai, look unchanged, and you call `publish_clip` again. Or the person exports this clip in the editor and you post it with `list_renders` and `publish_render`. Or, if they want the stock look, `render_clip`, show it, then `publish_render`. On a plan without `publish_render`, they post the clip from quso.ai. |
 
+## A batch call with refused items
+
+`import_media_batch`, `get_projects`, `render_clips` and `get_renders` answer normally even when some items are refused. A refused item has `ok: false` and an `error` with a `code` and a `message`: handle it by the table above.
+
+- When the table says to call again, send only the refused items. The others are already done.
+- `try_again` on an item whose message says it was interrupted: that item may have been done. Look for it with `list_projects` (an import) or `list_renders` (a render) before you ask for it again.
+- The whole `import_media_batch` call got no answer: the same links with the same `idempotency_key` each cannot import twice. Without keys, check `list_projects` first.
+
 ## A project that ends badly
 
 - Stage `failed`: `get_project` gives the error text. Tell the person; a new import of a different link or file is the only fix.
