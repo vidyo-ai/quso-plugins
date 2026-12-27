@@ -6,7 +6,7 @@ Turn long videos into short vertical clips, then post or schedule them to your s
 
 - Import a video from a link, or upload a file, and get clips with titles, scores, summaries and transcripts.
 - Find clips about a topic across your projects, and watch them in a panel in the chat, with their crop and captions.
-- Render a clip as a vertical 9:16 video with animated captions, and get a download link.
+- Render a clip as a vertical 9:16, square 1:1 or landscape 16:9 video with animated captions, and get a download link.
 - Post or schedule clips, finished renders, your own videos or images, and text posts to YouTube, TikTok, Instagram, Facebook, LinkedIn, X, Bluesky, Threads, Telegram, Reddit and Snapchat.
 - See, cancel or move your scheduled posts.
 
